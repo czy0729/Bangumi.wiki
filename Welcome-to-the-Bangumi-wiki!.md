@@ -1,5 +1,7 @@
 # 关于 Bangumi
 
+![czy0729.bangumi](https://visitor-badge.glitch.me/badge?page_id=czy0729.bangumi.wiki.001)
+
 ## 能做什么
 
 ### Bangumi 这个平台解决了作者很多的痛点，相见恨晚，简单概括不限于：
