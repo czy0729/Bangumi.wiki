@@ -1,5 +1,3 @@
-# Welcome to the Bangumi wiki!
-
 # 关于 Bangumi
 
 ## 能做什么
