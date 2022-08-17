@@ -1,7 +1,3 @@
-# 关于 Bangumi 第三方 APP
-
-![czy0729.bangumi](https://visitor-badge.glitch.me/badge?page_id=czy0729.bangumi.wiki.001)
-
 ## 能做什么
 
 ### Bangumi 这个平台解决了作者很多的痛点，相见恨晚，简单概括不限于：
@@ -29,3 +25,5 @@
 有时候客户端用户会问，为什么没有网页上面的某些功能，操作流程能不能改变一下，事实上第三方是没办法改变的，可以简单理解客户端只是网站使用的一个壳子。
 
 其实网页版已经足够好用，你也完全可以使用网页版而非本客户端，也不要因为你喜欢或不喜欢客户端里面的某个功能而去说网页版不好。
+
+![czy0729.bangumi](https://visitor-badge.glitch.me/badge?page_id=czy0729.bangumi.wiki.001)
