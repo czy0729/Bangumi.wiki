@@ -24,3 +24,5 @@ v6.4.2 (2022/06/10) 加入。
 [AltStore 官网](https://faq.altstore.io/)
 
 [可能会遇到的 Mail Plug 问题](https://faq.altstore.io/getting-started/how-to-install-altstore-macos/enable-mail-plug-in)
+
+![czy0729.bangumi](https://visitor-badge.glitch.me/badge?page_id=czy0729.bangumi.wiki.003)
