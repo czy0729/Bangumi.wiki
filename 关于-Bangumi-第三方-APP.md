@@ -1,4 +1,4 @@
-# 关于 Bangumi
+# 关于 Bangumi 第三方 APP
 
 ![czy0729.bangumi](https://visitor-badge.glitch.me/badge?page_id=czy0729.bangumi.wiki.001)
 
