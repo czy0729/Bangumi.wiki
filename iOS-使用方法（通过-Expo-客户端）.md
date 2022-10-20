@@ -10,7 +10,7 @@
 
 ![image](https://user-images.githubusercontent.com/13514316/185045379-d11b284b-38fa-438f-b771-052c4c667539.png)
 
-4. 输入账号：bgm@tv.com，密码：123456，登录。（这是作者在这个框架里面的开发账号，此框架支持把开发项目上传到云端并预览）
+4. 输入账号：bgm@tv.com，密码：12345678，登录。（这是作者在这个框架里面的开发账号，此框架支持把开发项目上传到云端并预览）
 
 ![image](https://user-images.githubusercontent.com/13514316/185045414-37072a9f-52dd-43f2-b800-7108aaa2b072.png)
 
